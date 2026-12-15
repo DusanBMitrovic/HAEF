@@ -1,0 +1,415 @@
+[
+ {
+  "id": "ronin_2022",
+  "name": "Ronin bridge",
+  "root": "G2",
+  "pre": "infeasible",
+  "pre_conds": {
+   "G1": "T",
+   "G2": "F",
+   "G3": "T",
+   "G4": "T",
+   "G5": "?",
+   "G6": "?"
+  },
+  "pre_root_val": "F",
+  "pre_root_reasons": [
+   "compromising 2 organization(s) is sufficient for threshold 5; scenario requires >= 3",
+   "missing negative tests: ['forged_signature', 'invalid_proof', 'replay', 'wrong_domain']"
+  ],
+  "pre_rules": [
+   "R1",
+   "R2b",
+   "R2c",
+   "R3",
+   "R4",
+   "R6",
+   "R7"
+  ],
+  "post": "infeasible",
+  "post_conds": {
+   "G1": "T",
+   "G2": "F",
+   "G3": "T",
+   "G4": "T",
+   "G5": "?",
+   "G6": "?"
+  },
+  "post_root_val": "F",
+  "post_root_reasons": [
+   "compromising 2 organization(s) is sufficient for threshold 5; scenario requires >= 3",
+   "missing negative tests: ['forged_signature', 'invalid_proof', 'replay', 'wrong_domain']"
+  ],
+  "post_rules": [
+   "R1",
+   "R2b",
+   "R2c",
+   "R3",
+   "R4",
+   "R6",
+   "R7"
+  ],
+  "baseline": true
+ },
+ {
+  "id": "harmony_2022",
+  "name": "Harmony Horizon bridge",
+  "root": "G2",
+  "pre": "infeasible",
+  "pre_conds": {
+   "G1": "T",
+   "G2": "F",
+   "G3": "T",
+   "G4": "T",
+   "G5": "?",
+   "G6": "?"
+  },
+  "pre_root_val": "F",
+  "pre_root_reasons": [
+   "compromising 1 organization(s) is sufficient for threshold 2; scenario requires >= 3",
+   "missing negative tests: ['forged_signature', 'invalid_proof', 'replay', 'wrong_domain']"
+  ],
+  "pre_rules": [
+   "R1",
+   "R2b",
+   "R2c",
+   "R3",
+   "R4",
+   "R6",
+   "R7"
+  ],
+  "post": "infeasible",
+  "post_conds": {
+   "G1": "T",
+   "G2": "F",
+   "G3": "T",
+   "G4": "T",
+   "G5": "?",
+   "G6": "?"
+  },
+  "post_root_val": "F",
+  "post_root_reasons": [
+   "compromising 1 organization(s) is sufficient for threshold 2; scenario requires >= 3",
+   "missing negative tests: ['forged_signature', 'invalid_proof', 'replay', 'wrong_domain']"
+  ],
+  "post_rules": [
+   "R1",
+   "R2b",
+   "R2c",
+   "R3",
+   "R4",
+   "R6",
+   "R7"
+  ],
+  "baseline": true
+ },
+ {
+  "id": "multichain_2023",
+  "name": "Multichain (MPC)",
+  "root": "G2",
+  "pre": "undetermined",
+  "pre_conds": {
+   "G1": "T",
+   "G2": "?",
+   "G3": "T",
+   "G4": "?",
+   "G5": "?",
+   "G6": "?"
+  },
+  "pre_root_val": "?",
+  "pre_root_reasons": [
+   "verification operator identities/organizations are not established",
+   "missing negative tests: ['forged_signature', 'invalid_proof', 'replay', 'wrong_domain']"
+  ],
+  "pre_rules": [
+   "R1",
+   "R2b",
+   "R2c",
+   "R3",
+   "R4",
+   "R6",
+   "R7"
+  ],
+  "post": "infeasible",
+  "post_conds": {
+   "G1": "T",
+   "G2": "F",
+   "G3": "T",
+   "G4": "?",
+   "G5": "?",
+   "G6": "?"
+  },
+  "post_root_val": "F",
+  "post_root_reasons": [
+   "compromising 1 organization(s) is sufficient for threshold 1; scenario requires >= 3",
+   "missing negative tests: ['forged_signature', 'invalid_proof', 'replay', 'wrong_domain']"
+  ],
+  "post_rules": [
+   "R1",
+   "R2b",
+   "R2c",
+   "R3",
+   "R4",
+   "R6",
+   "R7"
+  ],
+  "baseline": true
+ },
+ {
+  "id": "wormhole_2022",
+  "name": "Wormhole (Solana)",
+  "root": "G2",
+  "pre": "undetermined",
+  "pre_conds": {
+   "G1": "T",
+   "G2": "?",
+   "G3": "T",
+   "G4": "?",
+   "G5": "?",
+   "G6": "?"
+  },
+  "pre_root_val": "?",
+  "pre_root_reasons": [
+   "verifier depends on an outdated/unsafe API without a verified replacement",
+   "missing negative tests: ['forged_signature', 'invalid_proof', 'replay', 'wrong_domain']"
+  ],
+  "pre_rules": [
+   "R1",
+   "R2b",
+   "R2c",
+   "R3",
+   "R4",
+   "R6",
+   "R7"
+  ],
+  "post": "infeasible",
+  "post_conds": {
+   "G1": "T",
+   "G2": "F",
+   "G3": "T",
+   "G4": "?",
+   "G5": "?",
+   "G6": "?"
+  },
+  "post_root_val": "F",
+  "post_root_reasons": [
+   "negative test(s) fail: ['forged_signature'] -> invalid proof is accepted"
+  ],
+  "post_rules": [
+   "R1",
+   "R2b",
+   "R2c",
+   "R3",
+   "R4",
+   "R6",
+   "R7"
+  ],
+  "baseline": true
+ },
+ {
+  "id": "nomad_2022",
+  "name": "Nomad",
+  "root": "G2",
+  "pre": "undetermined",
+  "pre_conds": {
+   "G1": "T",
+   "G2": "?",
+   "G3": "T",
+   "G4": "?",
+   "G5": "?",
+   "G6": "?"
+  },
+  "pre_root_val": "?",
+  "pre_root_reasons": [
+   "missing negative tests: ['forged_signature', 'invalid_proof', 'replay', 'wrong_domain']",
+   "verification logic changed without repeated negative tests (M -> M')"
+  ],
+  "pre_rules": [
+   "R1",
+   "R2c",
+   "R3",
+   "R4",
+   "R4b",
+   "R6",
+   "R7",
+   "R10"
+  ],
+  "post": "infeasible",
+  "post_conds": {
+   "G1": "T",
+   "G2": "F",
+   "G3": "T",
+   "G4": "?",
+   "G5": "?",
+   "G6": "?"
+  },
+  "post_root_val": "F",
+  "post_root_reasons": [
+   "negative test(s) fail: ['invalid_proof'] -> invalid proof is accepted",
+   "verification logic changed without repeated negative tests (M -> M')"
+  ],
+  "post_rules": [
+   "R1",
+   "R2c",
+   "R3",
+   "R4",
+   "R4b",
+   "R6",
+   "R7",
+   "R10"
+  ],
+  "baseline": true
+ },
+ {
+  "id": "bnb_tokenhub_2022",
+  "name": "BNB Token Hub (IAVL)",
+  "root": "G2",
+  "pre": "undetermined",
+  "pre_conds": {
+   "G1": "T",
+   "G2": "?",
+   "G3": "T",
+   "G4": "T",
+   "G5": "?",
+   "G6": "?"
+  },
+  "pre_root_val": "?",
+  "pre_root_reasons": [
+   "missing negative tests: ['forged_signature', 'invalid_proof', 'replay', 'wrong_domain']"
+  ],
+  "pre_rules": [
+   "R1",
+   "R2c",
+   "R3",
+   "R4",
+   "R6",
+   "R7"
+  ],
+  "post": "infeasible",
+  "post_conds": {
+   "G1": "T",
+   "G2": "F",
+   "G3": "T",
+   "G4": "T",
+   "G5": "?",
+   "G6": "?"
+  },
+  "post_root_val": "F",
+  "post_root_reasons": [
+   "negative test(s) fail: ['invalid_proof'] -> invalid proof is accepted"
+  ],
+  "post_rules": [
+   "R1",
+   "R2c",
+   "R3",
+   "R4",
+   "R6",
+   "R7"
+  ],
+  "baseline": true
+ },
+ {
+  "id": "polynetwork_2021",
+  "name": "Poly Network",
+  "root": "G6",
+  "pre": "undetermined",
+  "pre_conds": {
+   "G1": "T",
+   "G2": "?",
+   "G3": "T",
+   "G4": "T",
+   "G5": "?",
+   "G6": "?"
+  },
+  "pre_root_val": "?",
+  "pre_root_reasons": [
+   "admin coalition or timelock is not established",
+   "it is not analysed whether privileged functions are reachable through messages"
+  ],
+  "pre_rules": [
+   "R1",
+   "R2b",
+   "R2c",
+   "R3",
+   "R4",
+   "R4b",
+   "R6",
+   "R7"
+  ],
+  "post": "infeasible",
+  "post_conds": {
+   "G1": "T",
+   "G2": "?",
+   "G3": "T",
+   "G4": "T",
+   "G5": "?",
+   "G6": "F"
+  },
+  "post_root_val": "F",
+  "post_root_reasons": [
+   "admin coalition or timelock is not established",
+   "changing the verifier set is reachable through an arbitrary cross-chain message"
+  ],
+  "post_rules": [
+   "R1",
+   "R2b",
+   "R2c",
+   "R3",
+   "R4",
+   "R4b",
+   "R6",
+   "R7"
+  ],
+  "baseline": true
+ },
+ {
+  "id": "qubit_2022",
+  "name": "Qubit QBridge",
+  "root": "G5",
+  "pre": "undetermined",
+  "pre_conds": {
+   "G1": "T",
+   "G2": "?",
+   "G3": "T",
+   "G4": "?",
+   "G5": "?",
+   "G6": "?"
+  },
+  "pre_root_val": "?",
+  "pre_root_reasons": [
+   "missing semantic tests: ['event_without_transfer', 'replay', 'schema_version']"
+  ],
+  "pre_rules": [
+   "R1",
+   "R2b",
+   "R2c",
+   "R3",
+   "R4",
+   "R6",
+   "R7"
+  ],
+  "post": "infeasible",
+  "post_conds": {
+   "G1": "T",
+   "G2": "?",
+   "G3": "T",
+   "G4": "?",
+   "G5": "F",
+   "G6": "?"
+  },
+  "post_root_val": "F",
+  "post_root_reasons": [
+   "confirmed schema incompatibility"
+  ],
+  "post_rules": [
+   "R1",
+   "R2b",
+   "R2c",
+   "R3",
+   "R4",
+   "R6",
+   "R7"
+  ],
+  "baseline": false
+ }
+]

@@ -1,0 +1,6 @@
+web3==8.0.0
+pynacl==1.6.2
+eth-account==0.14.0
+pytest
+hypothesis
+matplotlib

@@ -1,0 +1,48 @@
+{
+ "id": "multichain_2023:pre",
+ "A": {
+  "id": "various",
+  "finality": {
+   "type": "probabilistic",
+   "reorg_bound_blocks": null
+  }
+ },
+ "B": {
+  "id": "ethereum",
+  "finality": {
+   "type": "probabilistic",
+   "reorg_bound_blocks": null
+  }
+ },
+ "M": {
+  "route": {
+   "src": "various",
+   "dst": "various",
+   "status": "implemented"
+  },
+  "verification": {
+   "type": "mpc",
+   "threshold": null,
+   "operators": null,
+   "negative_tests_passed": null
+  },
+  "finality_policy": {
+   "confirmations": null
+  },
+  "upgrade": null,
+  "codec": null
+ },
+ "baseline_view": {
+  "declared_support": true,
+  "declared_signers": null,
+  "declared_decentralized": true
+ },
+ "S": {
+  "id": "S_bridge_irreversible",
+  "irreversible_action": true,
+  "min_independent_orgs": 3,
+  "min_independent_orgs_upgrade": 2,
+  "min_timelock_hours": 24,
+  "forbidden_fields": []
+ }
+}

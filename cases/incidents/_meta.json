@@ -1,0 +1,113 @@
+[
+ {
+  "id": "ronin_2022",
+  "name": "Ronin bridge",
+  "date": "2022-03-23",
+  "loss_usd_m": 624,
+  "root_cause": "compromised 5/9 validator keys: 4 Sky Mavis + 1 Axie DAO (unrevoked authorization from Nov. 2021)",
+  "root_cause_condition": "G2",
+  "sources": [
+   "Ronin postmortem (roninchain.com, 2022)",
+   "Zhang et al. SoK 2023 (arXiv:2312.12573)"
+  ],
+  "pre_known": {
+   "M.verification.operators": "4 Sky Mavis nodes + Axie DAO publicly listed in the validator set"
+  }
+ },
+ {
+  "id": "harmony_2022",
+  "name": "Harmony Horizon bridge",
+  "date": "2022-06-23",
+  "loss_usd_m": 100,
+  "root_cause": "2 of 5 multisig wallet keys compromised (2/5 threshold)",
+  "root_cause_condition": "G2",
+  "sources": [
+   "The Block, 24.06.2022",
+   "Harmony incident summary (2022)"
+  ],
+  "pre_known": {
+   "M.verification.operators": "2/5 threshold visible in the wallet contract; all signers from the same team"
+  }
+ },
+ {
+  "id": "multichain_2023",
+  "name": "Multichain (MPC)",
+  "date": "2023-07-07",
+  "loss_usd_m": 126,
+  "root_cause": "MPC nodes on one person's personal cloud server; control over all keys",
+  "root_cause_condition": "G2",
+  "sources": [
+   "Blockworks, 14.07.2023",
+   "Zhang et al. SoK 2023"
+  ],
+  "pre_known": {}
+ },
+ {
+  "id": "wormhole_2022",
+  "name": "Wormhole (Solana)",
+  "date": "2022-02-02",
+  "loss_usd_m": 320,
+  "root_cause": "verify_signatures did not check that the supplied account was the real sysvar (deprecated load_instruction_at)",
+  "root_cause_condition": "G2",
+  "sources": [
+   "Kudelski Security, 06.02.2022",
+   "Lee et al. SoK 2022 (arXiv:2210.16209)"
+  ],
+  "pre_known": {
+   "M.verification.deprecated_dependency": "Solana marked load_instruction_at as deprecated (Oct. 2021); patch in a public repository before the attack"
+  }
+ },
+ {
+  "id": "nomad_2022",
+  "name": "Nomad",
+  "date": "2022-08-01",
+  "loss_usd_m": 190,
+  "root_cause": "June 21, 2022 upgrade: initialization with root 0x00 made unproven messages acceptable",
+  "root_cause_condition": "G2",
+  "sources": [
+   "Nomad root cause analysis (05.08.2022)",
+   "Zhang et al. SoK 2023"
+  ],
+  "pre_known": {
+   "M.upgrade.verifier_changed_since_last_eval": "Replica contract upgrade publicly performed on June 21, 2022"
+  }
+ },
+ {
+  "id": "bnb_tokenhub_2022",
+  "name": "BNB Token Hub (IAVL)",
+  "date": "2022-10-06",
+  "loss_usd_m": 566,
+  "root_cause": "IAVL range-proof verification did not reject nodes with a right child -> forged proof",
+  "root_cause_condition": "G2",
+  "sources": [
+   "Halborn, okt. 2022",
+   "Zhang et al. SoK 2023"
+  ],
+  "pre_known": {}
+ },
+ {
+  "id": "polynetwork_2021",
+  "name": "Poly Network",
+  "date": "2021-08-10",
+  "loss_usd_m": 611,
+  "root_cause": "EthCrossChainManager could use an arbitrary message to trigger keeper-key changes",
+  "root_cause_condition": "G6",
+  "sources": [
+   "Lee et al. SoK 2022",
+   "Zhang et al. SoK 2023"
+  ],
+  "pre_known": {}
+ },
+ {
+  "id": "qubit_2022",
+  "name": "Qubit QBridge",
+  "date": "2022-01-27",
+  "loss_usd_m": 80,
+  "root_cause": "deposit with a zero token address emitted an event without an actual asset transfer",
+  "root_cause_condition": "G5",
+  "sources": [
+   "Zhang et al. SoK 2023"
+  ],
+  "pre_known": {}
+ }
+]

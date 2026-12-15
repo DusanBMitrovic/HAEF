@@ -1,0 +1,71 @@
+{
+ "id": "ronin_2022:pre",
+ "A": {
+  "id": "ronin",
+  "finality": {
+   "type": "deterministic"
+  }
+ },
+ "B": {
+  "id": "ethereum",
+  "finality": {
+   "type": "probabilistic",
+   "reorg_bound_blocks": null
+  }
+ },
+ "M": {
+  "route": {
+   "src": "ronin",
+   "dst": "ethereum",
+   "status": "implemented"
+  },
+  "verification": {
+   "type": "multisig",
+   "threshold": 5,
+   "operators": [
+    {
+     "org": "SkyMavis",
+     "keys": 4
+    },
+    {
+     "org": "AxieDAO",
+     "keys": 1
+    },
+    {
+     "org": null,
+     "keys": 1
+    },
+    {
+     "org": null,
+     "keys": 1
+    },
+    {
+     "org": null,
+     "keys": 1
+    },
+    {
+     "org": null,
+     "keys": 1
+    }
+   ],
+   "negative_tests_passed": null
+  },
+  "finality_policy": {
+   "waits_for_finality": true
+  },
+  "upgrade": null,
+  "codec": null
+ },
+ "baseline_view": {
+  "declared_support": true,
+  "declared_signers": 9
+ },
+ "S": {
+  "id": "S_bridge_irreversible",
+  "irreversible_action": true,
+  "min_independent_orgs": 3,
+  "min_independent_orgs_upgrade": 2,
+  "min_timelock_hours": 24,
+  "forbidden_fields": []
+ }
+}

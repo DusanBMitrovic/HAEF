@@ -1,0 +1,50 @@
+{
+ "id": "nomad_2022:pre",
+ "A": {
+  "id": "ethereum",
+  "finality": {
+   "type": "probabilistic",
+   "reorg_bound_blocks": null
+  }
+ },
+ "B": {
+  "id": "moonbeam",
+  "finality": {
+   "type": "deterministic"
+  }
+ },
+ "M": {
+  "route": {
+   "src": "moonbeam",
+   "dst": "ethereum",
+   "status": "implemented"
+  },
+  "verification": {
+   "type": "optimistic",
+   "negative_tests_passed": null
+  },
+  "finality_policy": {
+   "confirmations": null
+  },
+  "upgrade": {
+   "verifier_upgradable": true,
+   "admins": null,
+   "threshold": null,
+   "timelock_hours": null,
+   "verifier_changed_since_last_eval": true,
+   "post_upgrade_retest": null
+  },
+  "codec": null
+ },
+ "baseline_view": {
+  "declared_support": true
+ },
+ "S": {
+  "id": "S_bridge_irreversible",
+  "irreversible_action": true,
+  "min_independent_orgs": 3,
+  "min_independent_orgs_upgrade": 2,
+  "min_timelock_hours": 24,
+  "forbidden_fields": []
+ }
+}

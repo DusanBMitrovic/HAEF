@@ -1,0 +1,252 @@
+[
+ {
+  "case": "S2a:M_d0",
+  "F": "infeasible",
+  "conds": {
+   "G0": "T",
+   "G1": "T",
+   "G2": "T",
+   "G3": "T",
+   "G4": "F",
+   "G5": "T",
+   "G6": "T"
+  },
+  "Q": {},
+  "why": [
+   "route accepts after 0 confirmations, but reorganizations of up to 2 blocks are possible"
+  ]
+ },
+ {
+  "case": "S2a:M_d1",
+  "F": "infeasible",
+  "conds": {
+   "G0": "T",
+   "G1": "T",
+   "G2": "T",
+   "G3": "T",
+   "G4": "F",
+   "G5": "T",
+   "G6": "T"
+  },
+  "Q": {},
+  "why": [
+   "route accepts after 1 confirmations, but reorganizations of up to 2 blocks are possible"
+  ]
+ },
+ {
+  "case": "S2a:M_d2",
+  "F": "infeasible",
+  "conds": {
+   "G0": "T",
+   "G1": "T",
+   "G2": "T",
+   "G3": "T",
+   "G4": "F",
+   "G5": "T",
+   "G6": "T"
+  },
+  "Q": {},
+  "why": [
+   "route accepts after 2 confirmations, but reorganizations of up to 2 blocks are possible"
+  ]
+ },
+ {
+  "case": "S2a:M_d3",
+  "F": "feasible",
+  "conds": {
+   "G0": "T",
+   "G1": "T",
+   "G2": "T",
+   "G3": "T",
+   "G4": "T",
+   "G5": "T",
+   "G6": "T"
+  },
+  "Q": {
+   "C5_L_safe_p50_s": 4.0142570759999785,
+   "C5_L_safe_p95_s": 4.7670133009000555,
+   "C10_gas_accept": 70955.8
+  },
+  "why": []
+ },
+ {
+  "case": "S2a:M_d6",
+  "F": "feasible",
+  "conds": {
+   "G0": "T",
+   "G1": "T",
+   "G2": "T",
+   "G3": "T",
+   "G4": "T",
+   "G5": "T",
+   "G6": "T"
+  },
+  "Q": {
+   "C5_L_safe_p50_s": 7.0102105155000345,
+   "C5_L_safe_p95_s": 7.763281656699962,
+   "C10_gas_accept": 70955.8
+  },
+  "why": []
+ },
+ {
+  "case": "S2a:M_d3_one_org",
+  "F": "infeasible",
+  "conds": {
+   "G0": "T",
+   "G1": "T",
+   "G2": "F",
+   "G3": "T",
+   "G4": "T",
+   "G5": "T",
+   "G6": "T"
+  },
+  "Q": {},
+  "why": [
+   "compromising 1 organization(s) is sufficient for threshold 3; scenario requires >= 3"
+  ]
+ },
+ {
+  "case": "S2a:M_d3_naive_receiver",
+  "F": "infeasible",
+  "conds": {
+   "G0": "T",
+   "G1": "T",
+   "G2": "F",
+   "G3": "T",
+   "G4": "T",
+   "G5": "?",
+   "G6": "T"
+  },
+  "Q": {},
+  "why": [
+   "negative test(s) fail: ['duplicate_signer', 'wrong_domain'] -> invalid proof is accepted",
+   "missing semantic tests: ['payload_binding']"
+  ]
+ },
+ {
+  "case": "S2b:M_d0",
+  "F": "feasible",
+  "conds": {
+   "G0": "T",
+   "G1": "T",
+   "G2": "T",
+   "G3": "T",
+   "G4": "T",
+   "G5": "T",
+   "G6": "T"
+  },
+  "Q": {
+   "C5_L_safe_p50_s": 1.052146250499959,
+   "C5_L_safe_p95_s": 1.7720014887999977,
+   "C10_gas_accept": 70955.8
+  },
+  "why": []
+ },
+ {
+  "case": "S2b:M_d1",
+  "F": "feasible",
+  "conds": {
+   "G0": "T",
+   "G1": "T",
+   "G2": "T",
+   "G3": "T",
+   "G4": "T",
+   "G5": "T",
+   "G6": "T"
+  },
+  "Q": {
+   "C5_L_safe_p50_s": 2.0623323405000065,
+   "C5_L_safe_p95_s": 2.7634464741499354,
+   "C10_gas_accept": 70955.8
+  },
+  "why": []
+ },
+ {
+  "case": "S2b:M_d2",
+  "F": "feasible",
+  "conds": {
+   "G0": "T",
+   "G1": "T",
+   "G2": "T",
+   "G3": "T",
+   "G4": "T",
+   "G5": "T",
+   "G6": "T"
+  },
+  "Q": {},
+  "why": []
+ },
+ {
+  "case": "S2b:M_d3",
+  "F": "feasible",
+  "conds": {
+   "G0": "T",
+   "G1": "T",
+   "G2": "T",
+   "G3": "T",
+   "G4": "T",
+   "G5": "T",
+   "G6": "T"
+  },
+  "Q": {
+   "C5_L_safe_p50_s": 4.0142570759999785,
+   "C5_L_safe_p95_s": 4.7670133009000555,
+   "C10_gas_accept": 70955.8
+  },
+  "why": []
+ },
+ {
+  "case": "S2b:M_d6",
+  "F": "feasible",
+  "conds": {
+   "G0": "T",
+   "G1": "T",
+   "G2": "T",
+   "G3": "T",
+   "G4": "T",
+   "G5": "T",
+   "G6": "T"
+  },
+  "Q": {
+   "C5_L_safe_p50_s": 7.0102105155000345,
+   "C5_L_safe_p95_s": 7.763281656699962,
+   "C10_gas_accept": 70955.8
+  },
+  "why": []
+ },
+ {
+  "case": "S2b:M_d3_one_org",
+  "F": "infeasible",
+  "conds": {
+   "G0": "T",
+   "G1": "T",
+   "G2": "F",
+   "G3": "T",
+   "G4": "T",
+   "G5": "T",
+   "G6": "T"
+  },
+  "Q": {},
+  "why": [
+   "compromising 1 organization(s) is sufficient for threshold 3; scenario requires >= 3"
+  ]
+ },
+ {
+  "case": "S2b:M_d3_naive_receiver",
+  "F": "infeasible",
+  "conds": {
+   "G0": "T",
+   "G1": "T",
+   "G2": "F",
+   "G3": "T",
+   "G4": "T",
+   "G5": "?",
+   "G6": "T"
+  },
+  "Q": {},
+  "why": [
+   "negative test(s) fail: ['duplicate_signer', 'wrong_domain'] -> invalid proof is accepted",
+   "missing semantic tests: ['payload_binding']"
+  ]
+ }
+]

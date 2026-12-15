@@ -1,0 +1,52 @@
+{
+ "id": "polynetwork_2021:pre",
+ "A": {
+  "id": "ontology",
+  "finality": {
+   "type": "deterministic"
+  }
+ },
+ "B": {
+  "id": "ethereum",
+  "finality": {
+   "type": "probabilistic",
+   "reorg_bound_blocks": null
+  }
+ },
+ "M": {
+  "route": {
+   "src": "ontology",
+   "dst": "ethereum",
+   "status": "implemented"
+  },
+  "verification": {
+   "type": "committee",
+   "threshold": null,
+   "operators": null,
+   "negative_tests_passed": null
+  },
+  "finality_policy": {
+   "waits_for_finality": true
+  },
+  "upgrade": {
+   "verifier_upgradable": true,
+   "admins": null,
+   "threshold": null,
+   "timelock_hours": null,
+   "privileged_reachable_via_message": null
+  },
+  "codec": null
+ },
+ "baseline_view": {
+  "declared_support": true,
+  "declared_decentralized": true
+ },
+ "S": {
+  "id": "S_bridge_irreversible",
+  "irreversible_action": true,
+  "min_independent_orgs": 3,
+  "min_independent_orgs_upgrade": 2,
+  "min_timelock_hours": 24,
+  "forbidden_fields": []
+ }
+}

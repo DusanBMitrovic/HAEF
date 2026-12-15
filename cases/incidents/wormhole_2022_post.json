@@ -1,0 +1,128 @@
+{
+ "id": "wormhole_2022:post",
+ "A": {
+  "id": "ethereum",
+  "finality": {
+   "type": "probabilistic",
+   "reorg_bound_blocks": null
+  }
+ },
+ "B": {
+  "id": "solana",
+  "finality": {
+   "type": "probabilistic",
+   "reorg_bound_blocks": null
+  }
+ },
+ "M": {
+  "route": {
+   "src": "ethereum",
+   "dst": "solana",
+   "status": "implemented"
+  },
+  "verification": {
+   "type": "committee",
+   "threshold": 13,
+   "operators": [
+    {
+     "org": "guardian0",
+     "keys": 1
+    },
+    {
+     "org": "guardian1",
+     "keys": 1
+    },
+    {
+     "org": "guardian2",
+     "keys": 1
+    },
+    {
+     "org": "guardian3",
+     "keys": 1
+    },
+    {
+     "org": "guardian4",
+     "keys": 1
+    },
+    {
+     "org": "guardian5",
+     "keys": 1
+    },
+    {
+     "org": "guardian6",
+     "keys": 1
+    },
+    {
+     "org": "guardian7",
+     "keys": 1
+    },
+    {
+     "org": "guardian8",
+     "keys": 1
+    },
+    {
+     "org": "guardian9",
+     "keys": 1
+    },
+    {
+     "org": "guardian10",
+     "keys": 1
+    },
+    {
+     "org": "guardian11",
+     "keys": 1
+    },
+    {
+     "org": "guardian12",
+     "keys": 1
+    },
+    {
+     "org": "guardian13",
+     "keys": 1
+    },
+    {
+     "org": "guardian14",
+     "keys": 1
+    },
+    {
+     "org": "guardian15",
+     "keys": 1
+    },
+    {
+     "org": "guardian16",
+     "keys": 1
+    },
+    {
+     "org": "guardian17",
+     "keys": 1
+    },
+    {
+     "org": "guardian18",
+     "keys": 1
+    }
+   ],
+   "negative_tests_passed": null,
+   "deprecated_dependency": true,
+   "negative_tests_failed": [
+    "forged_signature"
+   ]
+  },
+  "finality_policy": {
+   "confirmations": null
+  },
+  "upgrade": null,
+  "codec": null
+ },
+ "baseline_view": {
+  "declared_support": true,
+  "declared_signers": 19
+ },
+ "S": {
+  "id": "S_bridge_irreversible",
+  "irreversible_action": true,
+  "min_independent_orgs": 3,
+  "min_independent_orgs_upgrade": 2,
+  "min_timelock_hours": 24,
+  "forbidden_fields": []
+ }
+}

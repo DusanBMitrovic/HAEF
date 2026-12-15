@@ -1,0 +1,47 @@
+{
+ "id": "bnb_tokenhub_2022:post",
+ "A": {
+  "id": "bnb_beacon",
+  "finality": {
+   "type": "deterministic"
+  }
+ },
+ "B": {
+  "id": "bsc",
+  "finality": {
+   "type": "probabilistic",
+   "reorg_bound_blocks": null
+  }
+ },
+ "M": {
+  "route": {
+   "src": "bnb_beacon",
+   "dst": "bsc",
+   "status": "implemented"
+  },
+  "verification": {
+   "type": "light_client",
+   "client_supports_source_consensus": true,
+   "negative_tests_passed": null,
+   "negative_tests_failed": [
+    "invalid_proof"
+   ]
+  },
+  "finality_policy": {
+   "waits_for_finality": true
+  },
+  "upgrade": null,
+  "codec": null
+ },
+ "baseline_view": {
+  "declared_support": true
+ },
+ "S": {
+  "id": "S_bridge_irreversible",
+  "irreversible_action": true,
+  "min_independent_orgs": 3,
+  "min_independent_orgs_upgrade": 2,
+  "min_timelock_hours": 24,
+  "forbidden_fields": []
+ }
+}

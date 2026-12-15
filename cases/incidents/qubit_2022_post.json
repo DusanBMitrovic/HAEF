@@ -1,0 +1,49 @@
+{
+ "id": "qubit_2022:post",
+ "A": {
+  "id": "ethereum",
+  "finality": {
+   "type": "probabilistic",
+   "reorg_bound_blocks": null
+  }
+ },
+ "B": {
+  "id": "bsc",
+  "finality": {
+   "type": "probabilistic",
+   "reorg_bound_blocks": null
+  }
+ },
+ "M": {
+  "route": {
+   "src": "ethereum",
+   "dst": "bsc",
+   "status": "implemented"
+  },
+  "verification": {
+   "type": "committee",
+   "threshold": null,
+   "operators": null,
+   "negative_tests_passed": null
+  },
+  "finality_policy": {
+   "confirmations": null
+  },
+  "upgrade": null,
+  "codec": {
+   "negative_tests_passed": null,
+   "known_mismatch": true
+  }
+ },
+ "baseline_view": {
+  "declared_support": true
+ },
+ "S": {
+  "id": "S_bridge_irreversible",
+  "irreversible_action": true,
+  "min_independent_orgs": 3,
+  "min_independent_orgs_upgrade": 2,
+  "min_timelock_hours": 24,
+  "forbidden_fields": []
+ }
+}

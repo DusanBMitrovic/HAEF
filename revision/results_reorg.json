@@ -1,0 +1,233 @@
+{
+ "P_REORG": 0.15,
+ "HORIZON": 20,
+ "CAL": 500,
+ "EPS": 0.01,
+ "TRIALS": 400,
+ "b_hat": 10,
+ "cal_max": 12,
+ "exceed": {
+  "0": 500,
+  "1": 254,
+  "2": 141,
+  "3": 79,
+  "4": 39,
+  "5": 23,
+  "6": 10,
+  "7": 8,
+  "8": 5,
+  "9": 2,
+  "10": 1,
+  "11": 1
+ },
+ "runs": {
+  "same_d0": {
+   "law": "same",
+   "q": 0.5,
+   "d": 0,
+   "trials": 400,
+   "accepted": 400,
+   "orphan_accepts": 53,
+   "removed_before_acceptance": 0,
+   "ci95": [
+    0.10085046466505712,
+    0.1697068675794775
+   ]
+  },
+  "same_d1": {
+   "law": "same",
+   "q": 0.5,
+   "d": 1,
+   "trials": 400,
+   "accepted": 367,
+   "orphan_accepts": 33,
+   "removed_before_acceptance": 33,
+   "ci95": [
+    0.05746835736279322,
+    0.11391072846740881
+   ]
+  },
+  "same_d2": {
+   "law": "same",
+   "q": 0.5,
+   "d": 2,
+   "trials": 400,
+   "accepted": 362,
+   "orphan_accepts": 13,
+   "removed_before_acceptance": 38,
+   "ci95": [
+    0.017416146084212134,
+    0.05493481675069276
+   ]
+  },
+  "same_d3": {
+   "law": "same",
+   "q": 0.5,
+   "d": 3,
+   "trials": 400,
+   "accepted": 345,
+   "orphan_accepts": 6,
+   "removed_before_acceptance": 55,
+   "ci95": [
+    0.005524109504580661,
+    0.032361294480775016
+   ]
+  },
+  "same_d4": {
+   "law": "same",
+   "q": 0.5,
+   "d": 4,
+   "trials": 400,
+   "accepted": 348,
+   "orphan_accepts": 10,
+   "removed_before_acceptance": 52,
+   "ci95": [
+    0.01205212011318594,
+    0.045494279298780006
+   ]
+  },
+  "same_d6": {
+   "law": "same",
+   "q": 0.5,
+   "d": 6,
+   "trials": 400,
+   "accepted": 349,
+   "orphan_accepts": 2,
+   "removed_before_acceptance": 51,
+   "ci95": [
+    0.0006060978093221481,
+    0.017944144605585428
+   ]
+  },
+  "same_d8": {
+   "law": "same",
+   "q": 0.5,
+   "d": 8,
+   "trials": 400,
+   "accepted": 345,
+   "orphan_accepts": 0,
+   "removed_before_acceptance": 55,
+   "ci95": [
+    0.0,
+    0.00917980458366526
+   ]
+  },
+  "same_d11": {
+   "law": "same",
+   "q": 0.5,
+   "d": 11,
+   "trials": 400,
+   "accepted": 336,
+   "orphan_accepts": 0,
+   "removed_before_acceptance": 64,
+   "ci95": [
+    0.0,
+    0.00917980458366526
+   ]
+  },
+  "shifted_d0": {
+   "law": "shifted",
+   "q": 0.7,
+   "d": 0,
+   "trials": 400,
+   "accepted": 400,
+   "orphan_accepts": 121,
+   "removed_before_acceptance": 0,
+   "ci95": [
+    0.25784249355286143,
+    0.3501085171757912
+   ]
+  },
+  "shifted_d1": {
+   "law": "shifted",
+   "q": 0.7,
+   "d": 1,
+   "trials": 400,
+   "accepted": 351,
+   "orphan_accepts": 65,
+   "removed_before_acceptance": 49,
+   "ci95": [
+    0.12770952317296902,
+    0.2023754536453029
+   ]
+  },
+  "shifted_d2": {
+   "law": "shifted",
+   "q": 0.7,
+   "d": 2,
+   "trials": 400,
+   "accepted": 327,
+   "orphan_accepts": 48,
+   "removed_before_acceptance": 73,
+   "ci95": [
+    0.08981820473352149,
+    0.1559393632449834
+   ]
+  },
+  "shifted_d3": {
+   "law": "shifted",
+   "q": 0.7,
+   "d": 3,
+   "trials": 400,
+   "accepted": 310,
+   "orphan_accepts": 38,
+   "removed_before_acceptance": 90,
+   "ci95": [
+    0.06810671552310078,
+    0.12806064599502015
+   ]
+  },
+  "shifted_d4": {
+   "law": "shifted",
+   "q": 0.7,
+   "d": 4,
+   "trials": 400,
+   "accepted": 303,
+   "orphan_accepts": 22,
+   "removed_before_acceptance": 97,
+   "ci95": [
+    0.03478548020372222,
+    0.08208923736452577
+   ]
+  },
+  "shifted_d6": {
+   "law": "shifted",
+   "q": 0.7,
+   "d": 6,
+   "trials": 400,
+   "accepted": 301,
+   "orphan_accepts": 9,
+   "removed_before_acceptance": 99,
+   "ci95": [
+    0.010338850958683777,
+    0.04228103003667281
+   ]
+  },
+  "shifted_d8": {
+   "law": "shifted",
+   "q": 0.7,
+   "d": 8,
+   "trials": 400,
+   "accepted": 302,
+   "orphan_accepts": 1,
+   "removed_before_acceptance": 98,
+   "ci95": [
+    6.32925169048572e-05,
+    0.013849769962013272
+   ]
+  },
+  "shifted_d11": {
+   "law": "shifted",
+   "q": 0.7,
+   "d": 11,
+   "trials": 400,
+   "accepted": 278,
+   "orphan_accepts": 1,
+   "removed_before_acceptance": 122,
+   "ci95": [
+    6.32925169048572e-05,
+    0.013849769962013272
+   ]
+  }
+ }
+}

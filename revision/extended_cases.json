@@ -1,0 +1,1705 @@
+{
+ "holdout": [
+  {
+   "id": "mixin_2023",
+   "name": "Mixin Network",
+   "date": "2023-09-23",
+   "loss": 200,
+   "root": "G2",
+   "A": {
+    "id": "mixin",
+    "finality": {
+     "type": "deterministic"
+    }
+   },
+   "B": {
+    "id": "ethereum",
+    "finality": {
+     "type": "probabilistic",
+     "reorg_bound_blocks": null
+    }
+   },
+   "M": {
+    "route": {
+     "status": "implemented"
+    },
+    "verification": {
+     "type": "mpc",
+     "threshold": null,
+     "operators": null,
+     "negative_tests_passed": null
+    },
+    "finality_policy": {
+     "waits_for_finality": null,
+     "confirmations": null
+    },
+    "upgrade": null,
+    "codec": null
+   },
+   "post": {
+    "M.verification.threshold": 1,
+    "M.verification.operators": [
+     {
+      "org": "one_operator",
+      "keys": 1
+     }
+    ]
+   },
+   "base": {
+    "declared_decentralized": true
+   },
+   "cause": "Keys of the network were reachable through one cloud database",
+   "src": [
+    "Halborn 2023",
+    "arXiv:2611.12252"
+   ],
+   "pre": "Public material described 35 mainnet nodes; custody of the keys was not disclosed"
+  },
+  {
+   "id": "heco_2023",
+   "name": "HECO Bridge",
+   "date": "2023-11-22",
+   "loss": 87,
+   "root": "G2",
+   "A": {
+    "id": "heco",
+    "finality": {
+     "type": "deterministic"
+    }
+   },
+   "B": {
+    "id": "ethereum",
+    "finality": {
+     "type": "probabilistic",
+     "reorg_bound_blocks": null
+    }
+   },
+   "M": {
+    "route": {
+     "status": "implemented"
+    },
+    "verification": {
+     "type": "multisig",
+     "threshold": 1,
+     "operators": [
+      {
+       "org": "Huobi_operator",
+       "keys": 1
+      }
+     ],
+     "negative_tests_passed": null
+    },
+    "finality_policy": {
+     "waits_for_finality": null,
+     "confirmations": null
+    },
+    "upgrade": null,
+    "codec": null
+   },
+   "post": {},
+   "base": {},
+   "cause": "Withdrawal function callable by one operator account; its key was compromised",
+   "src": [
+    "CertiK 2023"
+   ],
+   "pre": "The single operator role is visible in the bridge contract"
+  },
+  {
+   "id": "orbit_2023",
+   "name": "Orbit Bridge",
+   "date": "2023-12-31",
+   "loss": 82,
+   "root": "G2",
+   "A": {
+    "id": "orbit",
+    "finality": {
+     "type": "deterministic"
+    }
+   },
+   "B": {
+    "id": "ethereum",
+    "finality": {
+     "type": "probabilistic",
+     "reorg_bound_blocks": null
+    }
+   },
+   "M": {
+    "route": {
+     "status": "implemented"
+    },
+    "verification": {
+     "type": "multisig",
+     "threshold": 7,
+     "operators": [
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      }
+     ],
+     "negative_tests_passed": null
+    },
+    "finality_policy": {
+     "waits_for_finality": null,
+     "confirmations": null
+    },
+    "upgrade": null,
+    "codec": null
+   },
+   "post": {},
+   "base": {
+    "declared_signers": 10
+   },
+   "cause": "Seven of ten signer keys were used by the attacker; how they were obtained is not confirmed",
+   "src": [
+    "Blockworks 2024",
+    "Halborn 2024"
+   ],
+   "pre": "7-of-10 threshold visible; organisations behind the signers not public"
+  },
+  {
+   "id": "holograph_2024",
+   "name": "Holograph",
+   "date": "2024-06-13",
+   "loss": 14,
+   "root": "G6",
+   "A": {
+    "id": "mantle",
+    "finality": {
+     "type": "deterministic"
+    }
+   },
+   "B": {
+    "id": "ethereum",
+    "finality": {
+     "type": "probabilistic",
+     "reorg_bound_blocks": null
+    }
+   },
+   "M": {
+    "route": {
+     "status": "implemented"
+    },
+    "verification": {
+     "type": "committee",
+     "threshold": null,
+     "operators": null,
+     "negative_tests_passed": null
+    },
+    "finality_policy": {
+     "waits_for_finality": null,
+     "confirmations": null
+    },
+    "upgrade": {
+     "verifier_upgradable": true,
+     "admins": null,
+     "threshold": null,
+     "timelock_hours": null
+    },
+    "codec": null
+   },
+   "base": {
+    "declared_decentralized": true
+   },
+   "post": {
+    "M.upgrade.admins": [
+     {
+      "org": "former_contractor",
+      "keys": 1
+     }
+    ],
+    "M.upgrade.threshold": 1,
+    "M.upgrade.timelock_hours": 0
+   },
+   "cause": "A former contractor kept admin access and upgraded a contract that could inject bridge jobs",
+   "src": [
+    "Holograph post-mortem 2024",
+    "Halborn 2024"
+   ],
+   "pre": "Admin topology not documented"
+  },
+  {
+   "id": "ronin_2024",
+   "name": "Ronin Bridge V2",
+   "date": "2024-08-06",
+   "loss": 12,
+   "root": "G2",
+   "A": {
+    "id": "ronin",
+    "finality": {
+     "type": "deterministic"
+    }
+   },
+   "B": {
+    "id": "ethereum",
+    "finality": {
+     "type": "probabilistic",
+     "reorg_bound_blocks": null
+    }
+   },
+   "M": {
+    "route": {
+     "status": "implemented"
+    },
+    "verification": {
+     "type": "multisig",
+     "threshold": null,
+     "operators": null,
+     "negative_tests_passed": null
+    },
+    "finality_policy": {
+     "waits_for_finality": null,
+     "confirmations": null
+    },
+    "upgrade": {
+     "verifier_upgradable": true,
+     "admins": null,
+     "threshold": null,
+     "timelock_hours": null,
+     "verifier_changed_since_last_eval": true
+    },
+    "codec": null
+   },
+   "base": {
+    "declared_decentralized": true
+   },
+   "post": {
+    "M.verification.negative_tests_failed": [
+     "forged_signature"
+    ],
+    "M.upgrade.post_upgrade_retest": false
+   },
+   "cause": "Upgrade left the minimum vote weight uninitialised (zero)",
+   "src": [
+    "Verichains 2024",
+    "Halborn 2024"
+   ],
+   "pre": "Upgrade transaction of 6 August 2024 is public"
+  },
+  {
+   "id": "kelp_2026",
+   "name": "KelpDAO rsETH route",
+   "date": "2026-04-18",
+   "loss": 292,
+   "root": "G2",
+   "A": {
+    "id": "unichain",
+    "finality": {
+     "type": "deterministic"
+    }
+   },
+   "B": {
+    "id": "ethereum",
+    "finality": {
+     "type": "probabilistic",
+     "reorg_bound_blocks": null
+    }
+   },
+   "M": {
+    "route": {
+     "status": "implemented"
+    },
+    "verification": {
+     "type": "committee",
+     "threshold": 1,
+     "operators": [
+      {
+       "org": "LayerZero_Labs_DVN",
+       "keys": 1
+      }
+     ],
+     "negative_tests_passed": null
+    },
+    "finality_policy": {
+     "waits_for_finality": null,
+     "confirmations": null
+    },
+    "upgrade": null,
+    "codec": null
+   },
+   "post": {},
+   "base": {
+    "declared_decentralized": true
+   },
+   "cause": "Route accepted messages attested by one DVN; its infrastructure was compromised",
+   "src": [
+    "LayerZero statement 2026",
+    "Blockaid 2026",
+    "arXiv:2611.12252"
+   ],
+   "pre": "1-of-1 DVN configuration readable on-chain"
+  },
+  {
+   "id": "thorchain_2026",
+   "name": "THORChain",
+   "date": "2026-05-15",
+   "loss": 11,
+   "root": "G2",
+   "A": {
+    "id": "thorchain",
+    "finality": {
+     "type": "deterministic"
+    }
+   },
+   "B": {
+    "id": "ethereum",
+    "finality": {
+     "type": "probabilistic",
+     "reorg_bound_blocks": null
+    }
+   },
+   "M": {
+    "route": {
+     "status": "implemented"
+    },
+    "verification": {
+     "type": "mpc",
+     "threshold": null,
+     "operators": null,
+     "negative_tests_passed": null,
+     "deprecated_dependency": true
+    },
+    "finality_policy": {
+     "waits_for_finality": null,
+     "confirmations": null
+    },
+    "upgrade": null,
+    "codec": null
+   },
+   "base": {
+    "declared_decentralized": true
+   },
+   "post": {
+    "M.verification.negative_tests_failed": [
+     "invalid_proof"
+    ]
+   },
+   "cause": "Threshold-signature library accepted malformed key material, so one node rebuilt the vault key",
+   "src": [
+    "THORChain report 2026",
+    "QuillAudits 2026"
+   ],
+   "pre": "Weakness class in this signature library published in 2023"
+  },
+  {
+   "id": "verus_2026",
+   "name": "Verus-Ethereum Bridge",
+   "date": "2026-05-18",
+   "loss": 12,
+   "root": "G5",
+   "A": {
+    "id": "verus",
+    "finality": {
+     "type": "deterministic"
+    }
+   },
+   "B": {
+    "id": "ethereum",
+    "finality": {
+     "type": "probabilistic",
+     "reorg_bound_blocks": null
+    }
+   },
+   "M": {
+    "route": {
+     "status": "implemented"
+    },
+    "verification": {
+     "type": "committee",
+     "threshold": 8,
+     "operators": [
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      }
+     ],
+     "negative_tests_passed": null
+    },
+    "finality_policy": {
+     "waits_for_finality": null,
+     "confirmations": null
+    },
+    "upgrade": null,
+    "codec": {
+     "negative_tests_passed": null
+    }
+   },
+   "base": {
+    "declared_signers": 15
+   },
+   "post": {
+    "M.codec.known_mismatch": true
+   },
+   "cause": "Receiver did not compare source amount and payout amount",
+   "src": [
+    "Merkle Science 2026",
+    "Blockaid 2026"
+   ],
+   "pre": "8-of-15 notary threshold; no published semantic tests found"
+  },
+  {
+   "id": "afx_2026",
+   "name": "AFX Trade bridge",
+   "date": "2026-07-22",
+   "loss": 24,
+   "root": "G2",
+   "A": {
+    "id": "afx",
+    "finality": {
+     "type": "deterministic"
+    }
+   },
+   "B": {
+    "id": "arbitrum",
+    "finality": {
+     "type": "deterministic"
+    }
+   },
+   "M": {
+    "route": {
+     "status": "implemented"
+    },
+    "verification": {
+     "type": "multisig",
+     "threshold": 5,
+     "operators": [
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      }
+     ],
+     "negative_tests_passed": null
+    },
+    "finality_policy": {
+     "waits_for_finality": null,
+     "confirmations": null
+    },
+    "upgrade": null,
+    "codec": null
+   },
+   "base": {
+    "declared_signers": 7
+   },
+   "post": {
+    "M.verification.operators": [
+     {
+      "org": "AFX_operator",
+      "keys": 7
+     }
+    ]
+   },
+   "cause": "Five of seven validator keys, held by one operator, were compromised",
+   "src": [
+    "ETH Daily 2026",
+    "arXiv:2611.12252"
+   ],
+   "pre": "5-of-7 quorum visible; holders of the keys not public"
+  }
+ ],
+ "control": [
+  {
+   "id": "ibc",
+   "name": "IBC Cosmos Hub-Osmosis",
+   "A": {
+    "id": "cosmoshub",
+    "finality": {
+     "type": "deterministic"
+    }
+   },
+   "B": {
+    "id": "osmosis",
+    "finality": {
+     "type": "deterministic"
+    }
+   },
+   "base": {},
+   "M": {
+    "route": {
+     "status": "implemented"
+    },
+    "verification": {
+     "type": "light_client",
+     "threshold": null,
+     "operators": null,
+     "negative_tests_passed": [
+      "invalid_proof",
+      "wrong_domain",
+      "replay"
+     ],
+     "client_supports_source_consensus": true
+    },
+    "finality_policy": {
+     "waits_for_finality": true,
+     "confirmations": null
+    },
+    "upgrade": {
+     "verifier_upgradable": true,
+     "admins": null,
+     "threshold": null,
+     "timelock_hours": null
+    },
+    "codec": {
+     "negative_tests_passed": [
+      "replay"
+     ]
+    }
+   },
+   "src": [
+    "ibc-go f4282c1 test suite"
+   ]
+  },
+  {
+   "id": "ccip",
+   "name": "CCIP 2.0 (Ethereum)",
+   "A": {
+    "id": "ethereum",
+    "finality": {
+     "type": "probabilistic",
+     "reorg_bound_blocks": null
+    }
+   },
+   "B": {
+    "id": "ethereum",
+    "finality": {
+     "type": "probabilistic",
+     "reorg_bound_blocks": null
+    }
+   },
+   "base": {
+    "declared_decentralized": true
+   },
+   "M": {
+    "route": {
+     "status": "implemented"
+    },
+    "verification": {
+     "type": "committee",
+     "threshold": 9,
+     "operators": [
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      }
+     ],
+     "negative_tests_passed": [
+      "invalid_proof",
+      "forged_signature",
+      "wrong_domain",
+      "replay"
+     ]
+    },
+    "finality_policy": {
+     "waits_for_finality": null,
+     "confirmations": null
+    },
+    "upgrade": {
+     "verifier_upgradable": true,
+     "admins": [
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      }
+     ],
+     "threshold": 4,
+     "timelock_hours": 3
+    },
+    "codec": {
+     "negative_tests_passed": [
+      "replay",
+      "schema_version"
+     ]
+    }
+   },
+   "src": [
+    "L2BEAT discovery data, commit 9edc2b0",
+    "chainlink-ccip 1373a14 test suite"
+   ]
+  },
+  {
+   "id": "axelar",
+   "name": "Axelar gateway (Ethereum)",
+   "A": {
+    "id": "axelar",
+    "finality": {
+     "type": "deterministic"
+    }
+   },
+   "B": {
+    "id": "ethereum",
+    "finality": {
+     "type": "probabilistic",
+     "reorg_bound_blocks": null
+    }
+   },
+   "base": {
+    "declared_decentralized": true
+   },
+   "M": {
+    "route": {
+     "status": "implemented"
+    },
+    "verification": {
+     "type": "committee",
+     "threshold": null,
+     "operators": null,
+     "negative_tests_passed": [
+      "invalid_proof",
+      "forged_signature",
+      "wrong_domain",
+      "replay"
+     ]
+    },
+    "finality_policy": {
+     "waits_for_finality": null,
+     "confirmations": null
+    },
+    "upgrade": {
+     "verifier_upgradable": true,
+     "admins": null,
+     "threshold": null,
+     "timelock_hours": 72
+    },
+    "codec": {
+     "negative_tests_passed": [
+      "replay"
+     ]
+    }
+   },
+   "src": [
+    "L2BEAT discovery data, commit 9edc2b0",
+    "axelar-cgp-solidity a4367a0 test suite"
+   ]
+  },
+  {
+   "id": "gnosis",
+   "name": "Gnosis AMB",
+   "A": {
+    "id": "gnosis",
+    "finality": {
+     "type": "deterministic"
+    }
+   },
+   "B": {
+    "id": "ethereum",
+    "finality": {
+     "type": "probabilistic",
+     "reorg_bound_blocks": null
+    }
+   },
+   "base": {
+    "declared_signers": 7
+   },
+   "M": {
+    "route": {
+     "status": "implemented"
+    },
+    "verification": {
+     "type": "multisig",
+     "threshold": 4,
+     "operators": [
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      }
+     ],
+     "negative_tests_passed": [
+      "wrong_domain",
+      "replay"
+     ]
+    },
+    "finality_policy": {
+     "waits_for_finality": null,
+     "confirmations": null
+    },
+    "upgrade": {
+     "verifier_upgradable": true,
+     "admins": [
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      }
+     ],
+     "threshold": 8,
+     "timelock_hours": 0
+    },
+    "codec": {
+     "negative_tests_passed": [
+      "replay",
+      "schema_version"
+     ]
+    }
+   },
+   "src": [
+    "L2BEAT discovery data, commit 9edc2b0",
+    "tokenbridge-contracts 908a481 test suite"
+   ]
+  },
+  {
+   "id": "polygon",
+   "name": "Polygon PoS bridge",
+   "A": {
+    "id": "polygon",
+    "finality": {
+     "type": "deterministic"
+    }
+   },
+   "B": {
+    "id": "ethereum",
+    "finality": {
+     "type": "probabilistic",
+     "reorg_bound_blocks": null
+    }
+   },
+   "base": {
+    "declared_signers": 104
+   },
+   "M": {
+    "route": {
+     "status": "implemented"
+    },
+    "verification": {
+     "type": "committee",
+     "threshold": 2409770015,
+     "operators": [
+      {
+       "org": "entity0",
+       "keys": 421533126
+      },
+      {
+       "org": "entity1",
+       "keys": 355128740
+      },
+      {
+       "org": "entity2",
+       "keys": 260114767
+      },
+      {
+       "org": "entity3",
+       "keys": 225211653
+      },
+      {
+       "org": "entity4",
+       "keys": 215228619
+      },
+      {
+       "org": "entity5",
+       "keys": 207780686
+      },
+      {
+       "org": "entity6",
+       "keys": 191072868
+      },
+      {
+       "org": "entity7",
+       "keys": 174108004
+      },
+      {
+       "org": "entity8",
+       "keys": 167683386
+      },
+      {
+       "org": "entity9",
+       "keys": 156809382
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      },
+      {
+       "org": null,
+       "keys": 13191316
+      }
+     ],
+     "negative_tests_passed": null
+    },
+    "finality_policy": {
+     "waits_for_finality": null,
+     "confirmations": null
+    },
+    "upgrade": {
+     "verifier_upgradable": true,
+     "admins": [
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      },
+      {
+       "org": null,
+       "keys": 1
+      }
+     ],
+     "threshold": 5,
+     "timelock_hours": 0
+    },
+    "codec": null
+   },
+   "src": [
+    "L2BEAT discovery data, commit 9edc2b0"
+   ]
+  },
+  {
+   "id": "arbitrum",
+   "name": "Arbitrum One canonical bridge",
+   "A": {
+    "id": "arbitrum",
+    "finality": {
+     "type": "deterministic"
+    }
+   },
+   "B": {
+    "id": "ethereum",
+    "finality": {
+     "type": "probabilistic",
+     "reorg_bound_blocks": null
+    }
+   },
+   "base": {},
+   "M": {
+    "route": {
+     "status": "implemented"
+    },
+    "verification": {
+     "type": "optimistic",
+     "threshold": null,
+     "operators": null,
+     "negative_tests_passed": null
+    },
+    "finality_policy": {
+     "waits_for_finality": true,
+     "confirmations": null
+    },
+    "upgrade": {
+     "verifier_upgradable": true,
+     "admins": [
+      {
+       "org": "org0",
+       "keys": 3
+      },
+      {
+       "org": "org1",
+       "keys": 3
+      },
+      {
+       "org": "org2",
+       "keys": 3
+      },
+      {
+       "org": "org3",
+       "keys": 3
+      }
+     ],
+     "threshold": 9,
+     "timelock_hours": 0
+    },
+    "codec": null
+   },
+   "src": [
+    "L2BEAT discovery data, commit 9edc2b0",
+    "Arbitrum DAO Constitution, at most 3 council members per organisation"
+   ]
+  }
+ ]
+}
